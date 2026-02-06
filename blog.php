@@ -23,9 +23,9 @@ if (!$conn) {
 <div class="container py-5">
     <h2 class="text-center mb-4">📝 My Blog Posts</h2>
     <div class="alert alert-success">Successfully saved!</div>
-    <div class="alert alert-danger">Successfully saved!</div>
+    <!-- <div class="alert alert-danger">Successfully saved!</div>
     <div class="alert alert-warning">Successfully saved!</div>
-    <div class="alert alert-primary">Successfully saved!</div>
+    <div class="alert alert-primary">Successfully saved!</div> -->
     <div class="row">
         <?php
         $query = "SELECT * FROM post ORDER BY id ASC";
